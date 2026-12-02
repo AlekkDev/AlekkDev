@@ -1,10 +1,8 @@
 <div align="center">
 
-# Hi, I'm Alek Hanušić 👋
+<img src="./assets/banner.svg" alt="Alek Hanušić — Master's Candidate in Engineering Responsible AI Systems" width="100%" />
 
-**Master's Candidate in Engineering Responsible AI Systems** · **AI, Data & Cloud Engineering**
-
-Vienna / Krems, Austria 🇦🇹 · Originally from 🇧🇦 / 🇭🇷
+<br /><br />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alek-hanusic)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alekhanusic.dev@gmail.com)
