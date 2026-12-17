@@ -59,10 +59,10 @@ My main interests are applied AI and LLMs, data engineering, and cloud-native in
       <p><code>Python</code> <code>Docker</code> <code>Kubernetes</code> <code>Helm</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/AlekkDev/Networking-Messaging-Protocol">Networking Messaging Protocol</a></h4>
-      <p><i>Custom Reliable UDP Chat Protocol</i></p>
-      <p>UDP-based client-daemon messaging protocol for real-time chat, implementing a custom three-way handshake and stop-and-wait mechanism for reliable message delivery.</p>
-      <p><code>Python</code> <code>Sockets</code> <code>Multithreading</code> <code>UDP</code></p>
+      <h4><a href="https://github.com/AlekkDev/euro-transit-agent">EuroTransit Agent</a></h4>
+      <p><i>Stateful AI Rail &amp; Trip Planner</i></p>
+      <p>Weekend European rail and trip planner combining a LangGraph stateful workflow, FastMCP tools for live Open-Meteo weather and Transitous/MOTIS schedules, deterministic EUR budget math, and a human-in-the-loop approval checkpoint streamed over FastAPI SSE.</p>
+      <p><code>Python</code> <code>LangGraph</code> <code>FastMCP</code> <code>FastAPI</code> <code>Docker</code> <code>Pytest</code></p>
     </td>
   </tr>
 </table>
