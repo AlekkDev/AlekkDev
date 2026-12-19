@@ -16,7 +16,7 @@
 
 I'm a Master's student in **Engineering Responsible AI Systems** at IMC University of Applied Sciences Krems (B.Sc. in Informatics, 2022–2026). Previously, I worked as a CIO & Digital Office Intern at **OMV Aktiengesellschaft**, focusing on Power BI reporting, ServiceNow analytics, and digital transformation initiatives.
 
-My main interests are applied AI and LLMs, data engineering, and cloud-native infrastructure (Docker, Kubernetes, Helm).
+My main interests are applied AI and LLMs, data engineering, and computer hardware.
 
 ---
 
